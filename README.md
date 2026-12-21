@@ -1,5 +1,7 @@
 # Kratos Project Template
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](./LICENSE)
+
 ## 项目介绍
 基于go-kratos的评价评论系统，整个评价服务包含C端、B端和O端三部分，涉及C端用户发表评价，O端运营审核评价以及B端商家查看/回复评价等主要业务流程。
 该部分为一个独立的微服务中台项目。
